@@ -6,7 +6,7 @@ This repository contains the PICO edition of Lumi, originally built for Meta Que
 
 ## Install the APK
 
-Download `Lumi-PICO.apk` from the competition release. The package is `com.wordastudios.lumi.pico`, version 1.0 (build 1), targeting Android API 35 with a minimum of API 32. It contains ARM64 and x86-64 native code. To install on a running official PICO emulator using PICO CLI:
+Download [Lumi-PICO.apk](https://github.com/edsonsims/lumi-pico/releases/download/v1.0.0-pico.1/Lumi-PICO.apk) from the competition release. The package is `com.wordastudios.lumi.pico`, version 1.0 (build 1), targeting Android API 35 with a minimum of API 32. It contains ARM64 and x86-64 native code. To install on a running official PICO emulator using PICO CLI:
 
 ```sh
 pico-cli device list
@@ -26,6 +26,8 @@ Choose the PICO emulator when working with multiple devices. Grant microphone ac
 The room uses authored objects and works without a camera feed. The competition APK has no backend credentials. French and Brazilian Portuguese include 90 and 99 reference clips respectively. Other language packs include vocabulary, with limited offline voice coverage. Features that rely on remote speech or image services require a separately configured backend.
 
 ## Build from source
+
+Download and extract [Lumi-PICO-Source.zip](https://github.com/edsonsims/lumi-pico/raw/refs/heads/main/Lumi-PICO-Source.zip). The archive contains the Unity project, including its source code, assets, package lockfile and project settings.
 
 Use Unity **6000.0.85f2** with Android Build Support, Android SDK & NDK Tools and OpenJDK installed. The package manifest and lockfile pin the Unity dependencies. Open the `Unity` directory in Unity Hub. In the editor, choose **Lumi PICO → Build Android APK**. The output is `Builds/Lumi-PICO.apk` beside the Unity project. The included study scene is `Assets/_Project/Scenes/LumiPico.unity`.
 
